@@ -1,0 +1,150 @@
+
+body{
+    background-color: #fa4b0c27;
+}
+
+.container-padding {
+    padding: 0 60px;
+}
+
+.footer-banner {
+    background-image: url('../images/banner-image.svg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.contact-banner {
+    height: 350px;
+    margin-top: 80px;
+    background-image: url('../images/contact-us.background.svg');
+}
+
+.contact-label {
+    position: relative;
+}
+
+.contact-label::after{
+    content:'';
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #FA4A0C;
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.contact-label::before{
+    content:'';
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #FA4A0C;
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+@media screen and (max-width: 1200px) {
+    .container-padding {
+        padding: 0 20px !important;
+    }   
+}
+
+@media screen and (max-width: 1024px) {
+.trusted .title {
+    font-size: 25px;
+}
+
+.trusted .sub-title{
+    font-size: 20px;
+}
+
+.trusted .card {
+    height:  100px;
+}
+
+.about .cards-wrapper{
+    flex-wrap: wrap;
+    justify-content: left !important;
+    padding: 0 30px;
+}
+
+.about .cards-wrapper .cards {
+    margin-bottom: 30px;
+}
+}
+
+@media screen and (max-width: 820px) {
+    .trusted .card {
+        height:  80px !important;
+    }
+
+    .trusted .title{
+        font-size: 22px !important;
+    }
+
+    .trusted .sub-title{
+        font-size: 14px !important;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .trusted .sub-title{
+        font-size: 12px !important;
+    }
+
+    .trusted .card {
+        height:  75px !important;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .trusted{
+        text-align: center;
+    }
+
+    .trusted .title{
+        font-size: 6vw !important;
+    }
+
+    .trusted .tag-label {
+        font-size: 12px;
+    }
+
+    .trusted .card {
+        height:  140px !important;
+    }
+
+    .trusted .card h1{
+        font-size: 30px;
+    }
+}
+
+
+@media screen and (max-width: 500px) {
+    .trusted .card {
+        height:  100px !important;
+        width: 48% !important;
+    }
+
+    .about .cards-wrapper{
+        padding: 0;
+    }
+    .testimonials .card{
+        width: 100%;
+    }
+}
+
+
+@media screen and (max-width: 400px) {
+    .trusted .card {
+        height:  90px !important;
+    }
+    .trusted .card  h1{
+        font-size: 25px;
+    }
+}
